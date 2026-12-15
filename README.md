@@ -47,9 +47,27 @@ The KQL queries are available in the `rules/` directory.
 
 Detection results should be investigated in context before classifying activity as malicious.
 
+
 ## Evidence
 
-Screenshots of Windows Security events, Sentinel query results, analytics-rule configurations and confirmed incidents are organised in the `screenshots/` directory.
+The following screenshots document Windows event collection, KQL investigation, and Microsoft Sentinel alert generation.
+
+### Brute-Force Login Detection
+- [Windows Event ID 4625](screenshots/brute-force/failed-logon-4625.webp)
+- [Failed Login Events in Sentinel](screenshots/brute-force/failed-login-sentinel.webp)
+- [Analytics Rule Configuration](screenshots/brute-force/first-analytics-rule.webp)
+- [Sentinel Incident](screenshots/brute-force/brute-force-incident.webp)
+- [Alert Details](screenshots/brute-force/brute-force-alert-details.webp)
+
+### Local Administrator Detection
+- [Windows Security Events](screenshots/admin-account/admin-account-events-local.webp)
+- [Confirmed Sentinel Incident](screenshots/admin-account/admin-incident-confirmed.webp)
+
+### Encoded PowerShell Detection
+- [Windows Event ID 4688](screenshots/encoded-powershell/encoded-powershell-event4688.webp)
+- [Encoded PowerShell Events in Sentinel](screenshots/encoded-powershell/encoded-powershell-sentinel.webp)
+- [Confirmed Sentinel Incident](screenshots/encoded-powershell/encoded-powershell-rule(1).webp)
+ry.
 
 ## Skills Demonstrated
 
