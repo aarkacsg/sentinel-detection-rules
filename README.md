@@ -63,6 +63,4 @@ Screenshots of Windows Security events, Sentinel query results, analytics-rule c
 
 ## Project Context
 
-Completed as part of the MyFirstHack SOC Analyst practical learning roadmap.
-
 All security testing was performed in an authorized lab environment.
