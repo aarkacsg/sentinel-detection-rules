@@ -1,0 +1,12 @@
+
+SecurityEvent
+| where TimeGenerated > ago(30m)
+| where EventID == 4732
+| where TargetSid == "S-1-5-32-544"
+| project TimeGenerated,
+          Computer,
+          EventID,
+          AddedMember = MemberSid,
+          ChangedBy = SubjectAccount,
+          GroupName = TargetAccount,
+          TargetSid

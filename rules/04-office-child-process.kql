@@ -1,0 +1,12 @@
+
+SecurityEvent
+| where TimeGenerated > ago(30m)
+| where EventID == 4688
+| where ParentProcessName has_any
+    ("WINWORD.EXE", "EXCEL.EXE", "POWERPNT.EXE")
+| where NewProcessName endswith @"\powershell.exe"
+    or NewProcessName endswith @"\pwsh.exe"
+    or NewProcessName endswith @"\cmd.exe"
+| project TimeGenerated, Computer, Account,
+          ParentProcessName, NewProcessName,
+          CommandLine, EventID
