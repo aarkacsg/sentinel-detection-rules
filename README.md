@@ -53,22 +53,21 @@ Detection results should be investigated in context before classifying activity 
 The following screenshots document Windows event collection, KQL investigation, and Microsoft Sentinel alert generation.
 
 ### Brute-Force Login Detection
-- [Windows Event ID 4625](screenshots/brute-force/failed-logon-4625.webp)
-- [Failed Login Events in Sentinel](screenshots/brute-force/failed-login-sentinel.webp)
-- [Analytics Rule Configuration](screenshots/brute-force/first-analytics-rule.webp)
-- [Sentinel Incident](screenshots/brute-force/brute-force-incident.webp)
-- [Alert Details](screenshots/brute-force/brute-force-alert-details.webp)
+- [Windows Event ID 4625](screenshots/brute-force/failed-logon-4625.png)
+- [Failed Login Events in Sentinel](screenshots/brute-force/failed-login-sentinel.png)
+- [Analytics Rule Configuration](screenshots/brute-force/first-analytics-rule.png)
+- [Sentinel Incident](screenshots/brute-force/brute-force-incident.png)
+- [Alert Details](screenshots/brute-force/brute-force-alert-details.png)
 
 ### Local Administrator Detection
-- [Windows Security Events](screenshots/admin-account/admin-account-events-local.webp)
-- [Confirmed Sentinel Incident](screenshots/admin-account/admin-incident-confirmed.webp)
+- [Windows Security Events](screenshots/admin-account/admin-account-events-local.png)
+- [Confirmed Sentinel Incident](screenshots/admin-account/admin-incident-confirmed.png)
 
 ### Encoded PowerShell Detection
-- [Windows Event ID 4688](screenshots/encoded-powershell/encoded-powershell-event4688.webp)
-- [Encoded PowerShell Events in Sentinel](screenshots/encoded-powershell/encoded-powershell-sentinel.webp)
-- [Confirmed Sentinel Incident](screenshots/encoded-powershell/encoded-powershell-rule(1).webp)
-ry.
-
+- [Windows Event ID 4688](screenshots/encoded-powershell/encoded-powershell-event4688.png)
+- [Encoded PowerShell Events in Sentinel](screenshots/encoded-powershell/encoded-powershell-sentinel.png)
+- [Confirmed Sentinel Incident](screenshots/encoded-powershell/encoded-powershell-rule(1).png)
+  
 ## Skills Demonstrated
 
 - SIEM configuration and log analysis
